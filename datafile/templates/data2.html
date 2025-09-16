@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Tourism</title>
+</head>
+<body>
+    <h1>Welcome to Incredible India</h1>
+
+    {% for place in tourist_places %}
+        <p>Place_Name: {{ place.name }} </p>
+        <p>Location:{{ place.location }}</p>
+    {% endfor %}
+
+</body>
+</html>

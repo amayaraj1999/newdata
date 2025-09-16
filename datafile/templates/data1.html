@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    {% load static %}
+    <style>
+        /* A simple custom style for the body and main heading */
+        body {
+            background-color: #f8f9fa;
+        }
+        h1 {
+            color: #007bff;
+            font-weight: bold;
+        }
+        .india_img{
+             
+            width: 100%;
+            height: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container my-4">
+        <img src="{% static 'india_tour1.jpg' %}" class="img-fluid rounded shadow-sm mb-4 india_img" alt="A scenic view of a tourist place in India">
+        <h1 class="text-center">Tourist Places in India</h1>
+        <p class="text-secondary text-center">
+            India offers diverse tourist attractions, including natural landscapes, historical sites like the Taj Mahal,
+            and niche tourism like medical tourism and adventure tourism. While domestic tourism is growing, the sector 
+            is also attracting foreign tourists and contributing significantly to the economy through revenue and job 
+            creation. The Ministry of Tourism and various campaigns work to promote tourism, which is a major revenue 
+            source and a significant tool for socio-economic development in the country.
+        </p>
+
+        <h3 class="text-success mt-5 mb-3">Top Tourist Places in India</h3>
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Place</th>
+                        <th>State</th>
+                        <th>Famous For</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Taj Mahal</td>
+                        <td>Uttar Pradesh</td>
+                        <td>Symbol of Love, UNESCO World Heritage Site</td>
+                    </tr>
+                    <tr>
+                        <td>Jaipur</td>
+                        <td>Rajasthan</td>
+                        <td>The Pink City, Palaces & Forts</td>
+                    </tr>
+                    <tr>
+                        <td>Kerala Backwaters</td>
+                        <td>Kerala</td>
+                        <td>Houseboats & Nature</td>
+                    </tr>
+                    <tr>
+                        <td>Varanasi</td>
+                        <td>Uttar Pradesh</td>
+                        <td>Spiritual & Religious City, Ganges River Ghats</td> 
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
